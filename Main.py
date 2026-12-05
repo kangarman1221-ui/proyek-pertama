@@ -16,4 +16,4 @@ while True:
   else:
     print(f"benar! angkanya adalah {angka_rahasia}.")
     print(f"kamu menebak dalam {percobaan} kali percobaan.")
-    break
+   break
