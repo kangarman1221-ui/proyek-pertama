@@ -1,3 +1,5 @@
+"GAME TEBAK ANGKA"
+
 import random
 
 angka_rahasia = random.randint(1, 20)
@@ -18,7 +20,7 @@ while True:
     print(f"kamu menebak dalam {percobaan} kali percobaan.")
    break
 
------------------------------------------------
+---------------------------------------------
 "KALKULATOR"
 
 a = float(input("Angka 1: "))
